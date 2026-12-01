@@ -52,7 +52,7 @@ I enjoy working with **machine learning workflows**, and I continuously improve 
 
 ### 🔹 Generative AI
 
-A collection of hands-on **Generative AI projects covering LLMs, prompt engineering, text generation, image generation, and AI-powered** applications.
+A collection of hands-on **Generative AI projects covering LLMs, RAG, vector database, prompt engineering, text generation, image generation, and AI-powered** applications.
 
 ### 🔹 Machine Learning Practice Projects
 
